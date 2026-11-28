@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Suraksha Jeewani
+# Hi there 👋, I'm Suraksha Jeevani
 
 I'm a **web development student** and a recent **Intermediate (Pre-Engineering) graduate** 🎓.  
 I’m passionate about **creating websites** and currently learning **HTML, CSS, and a little bit of JavaScript**.  
