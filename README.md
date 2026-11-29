@@ -1,28 +1,35 @@
 # Hi there 👋, I'm Suraksha Jeevani
 
-I'm a **web development student** and a recent **Intermediate (Pre-Engineering) graduate** 🎓.  
-I’m passionate about **creating websites** and currently learning **HTML, CSS, and a little bit of JavaScript**.  
+🎓 Computer Systems Engineering Student
+
+💻 Learning C++, HTML, CSS and JavaScript.
+
+🌱 Interested in programming, problem-solving and web development.
 
 ---
 
 ## 🚀 About Me
-- 🔭 I’m currently learning **web development (HTML, CSS & JavaScript)**  
-- 🌱 Exploring responsive designs, layouts, and interactive web pages  
+- 🔭 I am a Computer Systems Engineering student at Sukkur IBA University.
+-  I enjoy learning programming and developing small projects to improve my skills.
+
 - 💡 I love building projects that help me practice and grow  
-- 📫 Reach me at: **[Your Email]** or connect on **[LinkedIn](https://www.linkedin.com/in/yourprofile/)**  
+- 📫 Reach me at: **[jewanisuraksha@gmail.com]** or connect on **[LinkedIn](https://www.linkedin.com/in/yourprofile/)**  
 - ⚡ Fun fact: I enjoy **designing simple, clean web pages** and learning new coding tricks 💻  
 
 ---
 
 ## 🛠️ Skills & Tools
-- **Languages:** HTML, CSS, JavaScript (beginner)  
+- **Languages:** HTML, CSS, JavaScript, c++
 - **Tools:** VS Code, Git & GitHub, Chrome DevTools  
 - **Other:** Responsive design, basic interactivity, web page layout  
 
 ---
 
-  
+  My Projects
+
+Hostel Management System (C++)
+
+Thanks for visiting my profile! 😊
 
 
 
-✨ I’m excited to **learn, build, and share** my projects as I grow into a professional web developer!
